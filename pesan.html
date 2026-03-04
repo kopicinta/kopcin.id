@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pesan Masuk - KOPCIN</title>
+<style>
+body{
+    font-family:Arial;
+    background:#f4f1ee;
+    text-align:center;
+    padding:100px 20px;
+}
+.box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    max-width:500px;
+    margin:auto;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+a{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#3e2723;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Terima Kasih 🙏</h2>
+    <p><strong>Nama:</strong> <span id="nama"></span></p>
+    <p><strong>Saran:</strong> <span id="saran"></span></p>
+
+    <a href="kontak.html">Kembali</a>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("nama").innerText = params.get("nama");
+document.getElementById("saran").innerText = params.get("saran");
+</script>
+
+</body>
+</html>

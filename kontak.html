@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak - KOPCIN</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f1ee;
+}
+
+/* NAVBAR */
+nav{
+    background:#3e2723;
+    padding:18px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    top:0;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+
+.menu-toggle{
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+}
+
+.menu{
+    position:fixed;
+    top:0;
+    right:-250px;
+    width:250px;
+    height:100%;
+    background:#3e2723;
+    padding-top:100px;
+    transition:0.4s;
+}
+
+.menu a{
+    display:block;
+    padding:20px 30px;
+    color:white;
+    text-decoration:none;
+}
+
+.menu a:hover{
+    color:#ffcc80;
+}
+
+/* HERO */
+.hero{
+    height:40vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('tempat1.jpeg') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    margin-top:70px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.contact-info, .contact-form{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* TOMBOL */
+.btn{
+    display:inline-block;
+    margin-top:8px;
+    padding:8px 15px;
+    border-radius:20px;
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+}
+
+.btn-wa{background:#25D366;}
+.btn-map{background:#EA4335;}
+
+.btn:hover{opacity:0.8;}
+
+/* TABEL JAM */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table th, table td{
+    padding:10px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+table th{
+    background:#3e2723;
+    color:white;
+}
+
+/* FORM */
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.contact-form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#3e2723;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#5d4037;
+}
+
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .container{flex-direction:column;}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="logo.jpeg"> KOPCIN
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="tempat.html">Tempat</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="tentang.html">Tentang</a>
+</div>
+
+<section class="hero">
+    <h1>Hubungi Kami ☕</h1>
+</section>
+
+<div class="container">
+
+<div class="contact-info">
+    <h2>Informasi Kontak</h2>
+
+    <p><strong>📞 Telepon / WhatsApp:</strong><br>
+    0895351453129<br>
+    <a href="https://wa.me/62895351453129" target="_blank" class="btn btn-wa">
+        Chat WhatsApp
+    </a>
+    </p>
+
+    <p><strong>📍 Alamat:</strong><br>
+    Dsn.Gempol cablek, Kedungsoko, Sukomoro, Nganjuk<br>
+    <a href="https://maps.app.goo.gl/vi1hySz8jsij68cD7" target="_blank" class="btn btn-map">
+        Buka di Google Maps
+    </a>
+    </p>
+
+    <h3>🕒 Jam Operasional</h3>
+    <table>
+        <tr>
+            <th>Hari</th>
+            <th>Jam</th>
+        </tr>
+        <tr>
+            <td>Senin - Jumat</td>
+            <td>15.30 - 18.00 WIB</td>
+        </tr>
+        <tr>
+            <td>Sabtu</td>
+            <td>05.00 - 08.30 WIB<br>15.00 - 18.00 WIB</td>
+        </tr>
+        <tr>
+            <td>Minggu</td>
+            <td>05.00 - 08.30 WIB<br>15.00 - 18.00 WIB</td>
+        </tr>
+    </table>
+</div>
+
+<div class="contact-form">
+    <h2>Saran Tentang Toko Kami</h2>
+
+    <form action="pesan.html" method="GET">
+        <input type="text" name="nama" placeholder="Nama Anda" required>
+        <textarea name="saran" rows="5" placeholder="Tulis saran Anda..." required></textarea>
+        <button type="submit">Kirim Saran</button>
+    </form>
+</div>
+
+</div>
+
+<footer>
+    <p>&copy; 2024 KOPCIN | All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    var menu = document.getElementById("menu");
+    if(menu.style.right === "0px"){
+        menu.style.right = "-250px";
+    } else {
+        menu.style.right = "0";
+    }
+}
+</script>
+
+</body>
+</html>
